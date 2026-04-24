@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+data/raw/*
+!data/raw/README.md
+
+data/processed/*
+!data/processed/README.md
+
+models/*.h5
+models/*.keras
+models/*.ckpt
+results/
+.DS_Store
